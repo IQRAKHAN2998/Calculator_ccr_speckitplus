@@ -1,55 +1,44 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# Simple Calculator Project Constitution
 
-## Core Principles
+## 1. Overview
+The goal of this project is to build a fully working Simple Calculator.
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Deliverables
+- `index.html`: The main HTML structure of the calculator.
+- `style.css`: Styling for the calculator's appearance.
+- `script.js`: All JavaScript logic for calculator functionality.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+## 2. Guiding Principles
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Code Quality
+- Code must be clean, readable, and well-structured.
+- Follow consistent naming conventions and formatting.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### User Interface
+- Use a simple and intuitive HTML layout for the calculator.
+- Apply modern CSS styling to ensure a visually appealing design.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### Technology Stack
+- All calculator logic must be implemented using vanilla JavaScript (no external libraries or frameworks).
+- Leverage standard HTML5 and CSS3 features.
 
-### [PRINCIPLE_6_NAME]
+## 3. Core Functionality
 
+The calculator must support the following features:
+- **Basic Arithmetic Operations**:
+    - Addition (`+`)
+    - Subtraction (`-`)
+    - Multiplication (`*`)
+    - Division (`/`)
+- **Control Functions**:
+    - Clear (`C` or `AC`): Resets the calculator to its initial state.
+    - Delete (`DEL` or `←`): Removes the last entered digit or operator.
+- **Input Handling**:
+    - Decimal point (`.`): Allows for floating-point number input.
+- **Calculation Flow**:
+    - Continuous calculation: Supports chaining operations (e.g., `2 + 3 = 5 + 1 = 6`).
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
-
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
-
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+## 4. Technical Stack
+- HTML5
+- CSS3
+- JavaScript (ES6+)
